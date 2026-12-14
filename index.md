@@ -46,6 +46,11 @@ In my spare time, I enjoy running, hiking, and trekking in nature.
   Indonesia's Largest Metropolitan Area", with Naufal Mohamad Firdausyan.
   [[Slides](/assets/APEF_Presentation_2025.pdf)]
 
+- "From Ores to Prosperity? The Local Welfare Effects of Mineral
+  Downstreaming Industry in Indonesia", with Yudistira Hendra Permana,
+  Muhammad Ryan Sanjaya, Anggi Rahajeng, Naufal Mohamad Firdausyan, and
+  Simon Feeny. *(Revision Requested)*
+
 > See the [Research](/research.html) page for the full list.
 
 ## Short Articles
