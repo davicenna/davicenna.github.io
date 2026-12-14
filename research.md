@@ -26,14 +26,15 @@ permalink: /research.html
   [[Working Paper](https://ideas.repec.org/p/gme/wpaper/202507006.html)]
   [[Slides](/assets/AASLE_2024.pdf)]
 
-- "The Impact of Commuting on Wages: Quasi-Experimental Evidence from
-  Indonesia's Largest Metropolitan Area", with Naufal Mohamad Firdausyan.
-  [[Slides](/assets/APEF_Presentation_2025.pdf)]
-
 - "From Ores to Prosperity? The Local Welfare Effects of Mineral
   Downstreaming Industry in Indonesia", with Yudistira Hendra Permana,
   Muhammad Ryan Sanjaya, Anggi Rahajeng, Naufal Mohamad Firdausyan, and
   Simon Feeny. *(Revision Requested)*
+
+- "The Impact of Commuting on Wages: Quasi-Experimental Evidence from
+  Indonesia's Largest Metropolitan Area", with Naufal Mohamad Firdausyan.
+  [[Slides](/assets/APEF_Presentation_2025.pdf)]
+
 
 - "Mines, Smelter, and Health: How Resource-Led Industrialization Shapes
   Community Health Development in Indonesia", with Muhammad Ryan Sanjaya,
