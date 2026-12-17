@@ -30,11 +30,12 @@ permalink: /research.html
   Downstreaming Industry in Indonesia", with Yudistira Hendra Permana,
   Muhammad Ryan Sanjaya, Anggi Rahajeng, Naufal Mohamad Firdausyan, and
   Simon Feeny. *(Revision Requested)*
-
+  
+- "Reassessing the Long-Term Effects of the 1997 Indonesian Forest Fires on Cognitive Development and Mental Health." *(Submitted)*
+  
 - "The Impact of Commuting on Wages: Quasi-Experimental Evidence from
   Indonesia's Largest Metropolitan Area", with Naufal Mohamad Firdausyan.
   [[Slides](/assets/APEF_Presentation_2025.pdf)]
-
 
 - "Mines, Smelter, and Health: How Resource-Led Industrialization Shapes
   Community Health Development in Indonesia", with Muhammad Ryan Sanjaya,
